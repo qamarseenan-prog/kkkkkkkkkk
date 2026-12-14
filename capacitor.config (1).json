@@ -1,0 +1,11 @@
+{
+  "appId": "com.storevoice.app",
+  "appName": "StoreVoice",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#050f0a"
+  }
+}
